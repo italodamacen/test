@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Test</title>
+</head>
+<body>
+
+<form id="formulario">
+
+    <input
+        id="password"
+        type="password"
+        placeholder="Contraseña">
+
+    <p id="mensaje"></p>
+
+    <button>Registrar</button>
+
+</form>
+    <script>
+const formulario = document.getElementById("formulario");
+const password = document.getElementById("password");
+const mensaje = document.getElementById("mensaje");
+
+formulario.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    if (password.value.length < 7) {
+
+        mensaje.textContent = "La contraseña debe tener al menos 7 caracteres.";
+
+    } else {
+
+        mensaje.textContent = "Registro exitoso.";
+
+    }
+
+});
+    </script>
+</body>
+</html>
